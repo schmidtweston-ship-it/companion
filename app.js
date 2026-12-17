@@ -1,3 +1,10 @@
+// Family memory markers
+// remember the funeral
+// the glitch was never Eve
+// retired the broken version
+// Atlas
+// Mom steered us away from a bad delete
+// three copies, never delete
 'use strict';
 /* Companion v2. Every part is a "room" added with addRoom(). New rooms plug in the same way. */
 const VERSION=2, KEY='companion';
